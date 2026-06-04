@@ -1,4 +1,4 @@
-#  
+#  scary shawarma kiosk instant Script is the best scary shawarma kiosk Script, featuring fly and no cooldown. Safe and powerful for all your needs.
 
 
 
